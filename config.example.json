@@ -1,0 +1,17 @@
+{
+  "user": {
+    "name": "Your Name",
+    "title": "Your Title",
+    "email": "your.email@example.com"
+  },
+  "paths": {
+    "prospectListDir": "C:\\Users\\yourname\\Documents\\Prospect list",
+    "gwsExe": "C:\\Users\\yourname\\.gemini\\config\\plugins\\google-workspace-cli\\npm\\bin\\gws.exe"
+  },
+  "email": {
+    "greeting": "Kia ora",
+    "signoff": "Ngā mihi",
+    "subjectTemplate": "Bespoke Web Design Proposal - {businessName}",
+    "bodyTemplate": "{greeting} {businessName} Team,\n\nMy name is {userName}, and I'm a digital experience builder. I recently profiled your business and was inspired to create a customized website design proposal for you.\n\nTo help you stand out and drive growth, I have generated a modern, high-converting website landing page layout using Stitch. I've saved the proposal materials locally in your prospect directory:\n- Profile: profile.json\n- Interactive Web Designs: /screens directory (saved under your prospect list directory)\n\nOur proposed design features a sleek, premium, and highly responsive user interface with curated typography, a harmonious color palette, and conversion-optimized call-to-actions.\n\nI would love to walk you through this interactive layout and discuss how we can customize it further to achieve your business goals. Are you open to a brief 10-minute chat this week?\n\n{signoff},\n\n{userName}\n{userTitle}\nEmail: {userEmail}"
+  }
+}

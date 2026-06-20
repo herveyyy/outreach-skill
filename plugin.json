@@ -1,0 +1,9 @@
+{
+  "name": "create-proposal-web",
+  "description": "Automates the workflow for web design prospect outreach: profiles businesses, generates Stitch landing pages, saves assets locally, and drafts outreach emails in Gmail.",
+  "version": "1.0.0",
+  "author": "Hervey Geralph Mapano",
+  "skills": [
+    "create-proposal-web"
+  ]
+}

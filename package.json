@@ -1,0 +1,18 @@
+{
+  "name": "create-proposal-web",
+  "version": "1.0.0",
+  "description": "CLI tool to profile prospects, download Stitch designs, and draft outreach emails",
+  "type": "module",
+  "bin": {
+    "create-proposal": "./scripts/create-proposal.mjs",
+    "setup-skill-profile": "./scripts/setup-skill-profile.mjs"
+  },
+  "scripts": {
+    "start": "node scripts/create-proposal.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["proposal", "stitch", "web-design", "outreach"],
+  "license": "MIT"
+}
